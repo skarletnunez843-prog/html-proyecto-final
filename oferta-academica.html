@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITLA | Técnico Superior</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero-page { background: linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)), url('https://placehold.co/1920x300/003366/ffffff?text=.') center/cover; padding: 60px 0; }
+        .carreras-scroll { display: flex; gap: 16px; overflow-x: auto; padding-bottom: 16px; scroll-snap-type: x mandatory; }
+        .carreras-scroll::-webkit-scrollbar { height: 6px; }
+        .carreras-scroll::-webkit-scrollbar-thumb { background: var(--itla-blue); border-radius: 3px; }
+        .carrera-card { min-width: 175px; max-width: 175px; border: 1px solid #e0e0e0; border-radius: 8px; overflow: hidden; scroll-snap-align: start; flex-shrink: 0; background: #fff; display: flex; flex-direction: column; }
+        .carrera-card img { width: 100%; height: 110px; object-fit: cover; }
+        .carrera-card .badge-nuevo { position: absolute; top: 8px; left: 8px; background: var(--itla-red); color: #fff; font-size: .65rem; padding: 2px 7px; border-radius: 3px; }
+        .carrera-card .card-body { padding: 10px; flex: 1; display: flex; flex-direction: column; }
+        .carrera-card h6 { font-size: .75rem; font-weight: 700; color: var(--itla-blue); margin-bottom: 6px; line-height: 1.3; }
+        .carrera-card .info { font-size: .7rem; color: #555; margin-bottom: 2px; }
+        .carrera-card .nectros { font-size: .68rem; color: var(--itla-red); font-weight: 600; margin-top: 6px; }
+        .carrera-card .btn-detalle { font-size: .68rem; padding: 4px 8px; border: 1px solid var(--itla-blue); color: var(--itla-blue); border-radius: 4px; background: #fff; }
+        .carrera-card .btn-inscribir { font-size: .68rem; padding: 4px 8px; background: var(--itla-blue); color: #fff; border: none; border-radius: 4px; }
+        .carrera-card .btn-inscribir:hover { background: var(--itla-red); }
+        .section-tab { border-bottom: 3px solid var(--itla-red); display: inline-block; font-weight: 700; color: var(--itla-blue); font-size: .85rem; padding-bottom: 4px; margin-bottom: 20px; }
+        .cta-banner { background: linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.3)), url('https://placehold.co/1920x200/003366/ffffff?text=.') center/cover; padding: 50px 0; }
+        .footer-real { background: var(--itla-blue); color: #cdd8e8; padding: 40px 0 0; }
+        .footer-real h6 { color: #fff; text-transform: uppercase; font-size: .75rem; letter-spacing: 1px; border-bottom: 1px solid rgba(255,255,255,.2); padding-bottom: 8px; margin-bottom: 12px; }
+        .footer-real p, .footer-real a { font-size: .82rem; color: #cdd8e8; text-decoration: none; }
+        .footer-real a:hover { color: #fff; }
+        .footer-bottom2 { background: #fff; padding: 18px 0; }
+        .cert-badge { width: 46px; height: 46px; border-radius: 50%; }
+    </style>
+</head>
+<body>
+<div id="header-placeholder"></div>
+<!-- Hero -->
+<div class="hero-page">
+    <div class="container text-center text-white">
+        <h1 class="fw-bold fs-2 mb-1">Técnico Superior</h1>
+        <nav aria-label="breadcrumb" class="d-flex justify-content-center">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Inicio</a></li>
+                <li class="breadcrumb-item active text-white">Técnico Superior</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- Carreras -->
+<div class="container my-5">
+    <div class="section-tab">Técnico Superior</div>
+
+    <div class="carreras-scroll" id="carrerasScroll">
+
+        <!-- Card macro generada por JS abajo -->
+
+    </div>
+
+    <!-- Flechas de navegación -->
+    <div class="d-flex justify-content-center gap-3 mt-3">
+        <button class="btn btn-sm btn-outline-secondary px-3" onclick="scroll(-1)"><i class="bi bi-chevron-left"></i></button>
+        <button class="btn btn-sm btn-outline-secondary px-3" onclick="scroll(1)"><i class="bi bi-chevron-right"></i></button>
+    </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-banner text-center text-white">
+    <h3 class="fw-bold mb-3">¡Tu futuro profesional empieza aquí!</h3>
+    <a href="contacto.html" class="btn btn-itla-red px-4 fw-semibold">¡Inscríbete!</a>
+</div>
+
+<!-- Footer -->
+<script>
+const carreras = [
+  { nombre: "Tecnólogo en Ciberseguridad", color: "003366", nuevo: true, nectros: "Santo Domingo Norte" },
+  { nombre: "Animaciones Interactivas y Videojuegos", color: "1a237e" },
+  { nombre: "Telecomunicaciones", color: "0055a5" },
+  { nombre: "Inteligencia Artificial", color: "004d40" },
+  { nombre: "Informática Forense", color: "1b5e20" },
+  { nombre: "Energías Renovables", color: "33691e" },
+  { nombre: "Redes de Información", color: "006064" },
+  { nombre: "Mecatrónica", color: "37474f" },
+  { nombre: "Manufactura Automatizada", color: "4a148c" },
+  { nombre: "Manufactura de Dispositivos Médicos", color: "880e4f" },
+  { nombre: "Diseño Industrial", color: "bf360c" },
+  { nombre: "Multimedia", color: "e65100" },
+  { nombre: "Sonido", color: "f57f17" },
+  { nombre: "Desarrollo de Software", color: "003366" },
+  { nombre: "Analítica y Ciencia de los Datos", color: "0d47a1" },
+  { nombre: "Seguridad Informática", color: "1a237e" },
+];
+
+const container = document.getElementById("carrerasScroll");
+carreras.forEach(c => {
+    container.innerHTML += `
+    <div class="carrera-card shadow-sm">
+        <div class="position-relative">
+            <img src="https://placehold.co/175x110/${c.color}/ffffff?text=${encodeURIComponent(c.nombre.substring(0,10))}" alt="${c.nombre}">
+            ${c.nuevo ? '<span class="badge-nuevo">NUEVO</span>' : ''}
+        </div>
+        <div class="card-body">
+            <h6>${c.nombre}</h6>
+            <p class="info"><i class="bi bi-clock me-1"></i>2 años y 4 meses | 74 créditos cuatrimestrales</p>
+            <p class="info"><i class="bi bi-laptop me-1"></i>Modalidad: Presencial</p>
+            ${c.nectros ? `<p class="nectros"><i class="bi bi-geo-alt me-1"></i>${c.nectros}</p>` : ''}
+            <div class="d-flex gap-1 mt-auto pt-2">
+                <button class="btn-detalle">Detalle</button>
+                <button class="btn-inscribir">Inscribirse</button>
+            </div>
+        </div>
+    </div>`;
+});
+
+function scroll(dir) {
+    container.scrollBy({ left: dir * 400, behavior: 'smooth' });
+}
+</script>
+<div id="footer-placeholder"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/components.js"></script>
+</body>
+</html>

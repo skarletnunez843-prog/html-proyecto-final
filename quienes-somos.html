@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ITLA | Quiénes Somos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero-page { background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)), url('https://placehold.co/1920x300/003366/ffffff?text=.') center/cover; padding: 60px 0; }
+        .valores-section { background: linear-gradient(135deg, #003366 0%, #0055a5 50%, #003366 100%); position: relative; overflow: hidden; }
+        .valores-section::before { content:''; position:absolute; inset:0; background:url('https://placehold.co/800x800/0055a5/0066cc?text=.') center/cover; opacity:.08; }
+        .card-mvv { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.25); border-radius: 10px; color: #fff; backdrop-filter: blur(4px); }
+        .card-mvv h5 { color: #fff; border-bottom: 2px solid var(--itla-red); padding-bottom: 8px; }
+        .card-mvv p, .card-mvv li { font-size: .88rem; color: rgba(255,255,255,.88); }
+        .objetivo-icon { width: 28px; height: 28px; border-radius: 50%; background: var(--itla-blue); color:#fff; display:flex; align-items:center; justify-content:center; font-size:.75rem; flex-shrink:0; }
+        .himno-section { background: linear-gradient(135deg, #003366, #001a33); color: #cdd8e8; }
+        .himno-text p { font-style: italic; line-height: 2; font-size: .92rem; }
+    </style>
+</head>
+<body>
+<div id="header-placeholder"></div>
+<!-- Page Hero -->
+<div class="hero-page">
+    <div class="container text-center text-white">
+        <h1 class="fw-bold fs-2 mb-1">Quiénes Somos</h1>
+        <nav aria-label="breadcrumb" class="d-flex justify-content-center">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="index.html" class="text-white-50">Inicio</a></li>
+                <li class="breadcrumb-item active text-white">Quiénes Somos</li>
+            </ol>
+        </nav>
+    </div>
+</div>
+
+<!-- Descripción + Video -->
+<div class="container my-5">
+    <h5 class="section-title">Quiénes somos</h5>
+    <div class="row g-4 align-items-start">
+        <div class="col-md-7">
+            <p>El Instituto Tecnológico de Las Américas (ITLA) es una institución técnica de estudios superiores, fundada en el año 2000 por el Estado Dominicano. Único especializado en educación tecnológica en la República Dominicana, ha sido ganador de diversos reconocimientos por la prestigio y calidad de sus servicios, entre ellos el Premio Nacional a la Calidad que otorga el Ministerio de Administración Pública y ha sido el instituto con mayor puntaje entre todos los académicos en rendirle al gobierno.</p>
+            <p>Esta institución está comprometida a transformar la vida de la juventud dominicana mediante una formación académica que les capacite para utilizar la tecnología como catalizadora del desarrollo social y humano de los ciudadanos.</p>
+            <p>Las áreas de especialización del ITLA son: Desarrollo de Software, Redes de Información, Multimedia, Mecatrónica, Manufactura Automatizado y Seguridad Informática, contando con los recursos de última generación.</p>
+        </div>
+        <div class="col-md-5">
+            <div class="ratio ratio-16x9 rounded shadow overflow-hidden">
+                <iframe src="https://www.youtube.com/embed/FCigbF2J6tc" title="Video Institucional ITLA" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Valores Institucionales (fondo azul) -->
+<div class="valores-section py-5">
+    <div class="container position-relative">
+        <h4 class="text-white text-center fw-bold mb-4">VALORES INSTITUCIONALES</h4>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card-mvv p-4 h-100">
+                    <h5>Misión</h5>
+                    <p>Formar profesionales de vocación técnica y tecnológica superior, en el marco de una educación de calidad; capaces de brindar servicios con excelencia en las áreas del conocimiento y la tecnología; facilitando así su incorporación al mercado laboral, con los más altos estándares de competitividad, que contribuyan al desarrollo económico y social de la República Dominicana.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-mvv p-4 h-100">
+                    <h5>Visión</h5>
+                    <p>Ser la institución líder en la formación de profesionales de la tecnología a nivel superior en el área del Caribe, con programas de desarrollo actualizados, tecnológicamente adecuados, que permitan la integración de equipos de desarrollo eficaces y productivos; cuyos ambientes de negocios contribuyan al desarrollo sostenible con criterio económico, social, productivo, contribuyen a los principios y condiciones necesarias a nivel nacional e internacional.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card-mvv p-4 h-100">
+                    <h5>Valores</h5>
+                    <ul class="list-unstyled mt-2">
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Compromiso</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Cooperación</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Equidad</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Responsabilidad</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Honestidad</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Respeto</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Integridad</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Lealtad</li>
+                        <li class="mb-1"><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Dignidad</li>
+                        <li><i class="bi bi-chevron-right me-1" style="color:var(--itla-red)"></i>Transparencia</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Objetivos de Calidad -->
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="bg-white rounded-3 p-4 shadow">
+                    <h6 class="fw-bold mb-3" style="color:var(--itla-blue)">OBJETIVOS DE CALIDAD</h6>
+                    <div class="row g-3 align-items-start">
+                        <div class="col-md-4">
+                            <img src="https://itla.edu.do/wp-content/uploads/2025/02/IMG_6094.jpeg" class="img-fluid rounded shadow-sm">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="d-flex gap-2 mb-3">
+                                <div class="objetivo-icon">1</div>
+                                <p class="mb-0 small text-muted"><strong>Satisfacer las expectativas de los clientes</strong> de los diversos programas tecnológicos — en un 93%.</p>
+                            </div>
+                            <div class="d-flex gap-2 mb-3">
+                                <div class="objetivo-icon">2</div>
+                                <p class="mb-0 small text-muted"><strong>Cumplir con los requisitos legales</strong> y de las normas de referencia ISO 9001:2015 en un 93%.</p>
+                            </div>
+                            <div class="d-flex gap-2 mb-3">
+                                <div class="objetivo-icon">3</div>
+                                <p class="mb-0 small text-muted"><strong>Cumplir con las expectativas de los partes interesadas:</strong> Índice de satisfacción estudiantil 90% · Índice de satisfacción de las partes interesadas externas 93%.</p>
+                            </div>
+                            <div class="d-flex gap-2 mb-3">
+                                <div class="objetivo-icon">4</div>
+                                <p class="mb-0 small text-muted"><strong>Garantizar la mejora continua</strong> de los procesos académicos y administrativos: Tasa de cumplimiento de planes de mejora 85%; tiempo promedio de respuesta a solicitudes 48hrs; índice de seguimiento y cierre de acciones 80%.</p>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <div class="objetivo-icon">5</div>
+                                <p class="mb-0 small text-muted"><strong>Fomentar prácticas sostenibles y éticas</strong> — promover cultura de prácticas sostenibles con monitoreo de procesos administrativos que integren prácticas sostenibles (ahorro energético, reducción de papel, etc.).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Himno Institucional -->
+<div class="himno-section py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-md-6 himno-text">
+                <h5 class="text-white fw-bold mb-4">Himno Institucional</h5>
+                <p>Un día de este sueño,<br>de este sueño que tengo,<br>Hacen un mundo diferente<br>donde importen los trabajos.</p>
+                <p>Si tú no sé quién eres,<br>no importa cómo eres,<br>sólo importa cuánto quieres<br>y hasta dónde puedes llegar.</p>
+                <p>El futuro está en sus manos,<br>no se puede ver ni tocar,<br>El el futuro yo el ITLA,<br>para mí 1, 2, 3, el en total.</p>
+                <p>Siempre di frente, siempre arriba,<br>Siempre hasta la cima,<br>Lleguemos a lo alto<br>para honrar nuestra nación.</p>
+                <p>El futuro será en sus manos,<br>no se puede ver ni tocar,<br>el futuro yo el ITLA.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm-WRbncxh9dQ4EKtPYlZUxCOVtJK0x36Ygw&s" alt="Escudo ITLA" class="img-fluid" style="max-width:220px;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/components.js"></script>
+</body>
+</html>

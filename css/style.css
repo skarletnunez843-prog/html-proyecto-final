@@ -1,0 +1,78 @@
+:root {
+    --itla-blue: #003366;
+    --itla-red: #e30613;
+    --itla-gray: #f4f6f8;
+}
+
+body { font-family: 'Segoe UI', Arial, sans-serif; color: #333; }
+
+/* Top bar */
+.navbar-top { background-color: var(--itla-blue); color: #fff; padding: 6px 0; font-size: 0.8rem; }
+.navbar-top a { color: rgba(255,255,255,0.8); text-decoration: none; }
+.navbar-top a:hover { color: #fff; }
+
+/* Main navbar */
+.main-nav .nav-link { color: var(--itla-blue) !important; font-weight: 600; text-transform: uppercase; font-size: 0.82rem; letter-spacing: .3px; }
+.main-nav .nav-link:hover, .main-nav .nav-link.active { color: var(--itla-red) !important; }
+.main-nav .dropdown-item:hover { color: var(--itla-red); background: var(--itla-gray); }
+.navbar-toggler { border-color: var(--itla-blue); }
+
+/* Hero carousel */
+.carousel-item img { height: 480px; object-fit: cover; filter: brightness(1); }
+.carousel-caption { background: rgba(0,0,0,.45); padding: 20px 28px; border-radius: 8px; bottom: 18%; }
+.carousel-caption h5 { font-size: 1.6rem; font-weight: 700; }
+.carousel-control-prev-icon,
+.carousel-control-next-icon { background-color: rgba(0,0,0,.4); border-radius: 50%; padding: 20px; }
+.carousel-caption { display: none !important; }
+.carousel-item::before,
+.carousel-item::after { display: none !important; }
+
+/* Section title */
+.section-title { border-left: 5px solid var(--itla-red); padding-left: 14px; margin-bottom: 28px; color: var(--itla-blue); font-weight: 700; }
+
+/* Icon boxes */
+.icon-box { padding: 28px 16px; border: 1px solid #e0e0e0; border-radius: 10px; transition: .25s; cursor: pointer; background: #fff; }
+.icon-box:hover { border-color: var(--itla-blue); transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,51,102,.12); }
+.icon-box i { font-size: 2.2rem; color: var(--itla-blue); display: block; margin-bottom: 10px; }
+.icon-box p { margin: 0; font-weight: 600; font-size: .9rem; color: #444; }
+
+/* Cards */
+.card-custom { border: none; box-shadow: 0 3px 10px rgba(0,0,0,.08); transition: .25s; }
+.card-custom:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,.13); }
+.card-custom .card-title { color: var(--itla-blue); font-weight: 700; }
+
+/* Sidebar box */
+.sidebar-box { background: var(--itla-gray); padding: 20px; border-radius: 8px; border-top: 4px solid var(--itla-blue); }
+.sidebar-box a { color: var(--itla-blue); }
+.sidebar-box a:hover { color: var(--itla-red); }
+
+/* Stats strip */
+.stats-strip { background: var(--itla-blue); color: #fff; padding: 30px 0; }
+.stats-strip .stat-num { font-size: 2.2rem; font-weight: 800; color: var(--itla-red); }
+
+/* Timeline */
+.timeline { border-left: 4px solid var(--itla-red); padding-left: 24px; }
+.timeline-item { position: relative; margin-bottom: 28px; }
+.timeline-item::before { content: ''; position: absolute; left: -33px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: var(--itla-red); border: 3px solid #fff; box-shadow: 0 0 0 2px var(--itla-red); }
+
+/* Buttons */
+.btn-itla { background: var(--itla-blue); color: #fff; border: none; }
+.btn-itla:hover { background: #002244; color: #fff; }
+.btn-itla-red { background: var(--itla-red); color: #fff; border: none; }
+.btn-itla-red:hover { background: #b5040f; color: #fff; }
+
+/* Footer */
+footer { background-color: var(--itla-blue); color: #cdd8e8; padding: 44px 0 0; margin-top: 60px; }
+footer h5 { color: #fff; font-weight: 700; border-bottom: 2px solid var(--itla-red); padding-bottom: 8px; margin-bottom: 14px; }
+footer a { color: #cdd8e8; text-decoration: none; }
+footer a:hover { color: #fff; }
+.footer-bottom { background: #002244; padding: 14px 0; font-size: .8rem; color: #8facc8; margin-top: 30px; }
+.footer-social i { font-size: 1.4rem; margin-right: 10px; color: #8facc8; transition: .2s; }
+.footer-social i:hover { color: #fff; }
+
+@media (max-width: 768px) {
+    .carousel-item img { height: 220px; }
+    .carousel-caption { bottom: 5%; padding: 10px 14px; }
+    .carousel-caption h5 { font-size: 1rem; }
+    .stats-strip .stat-num { font-size: 1.6rem; }
+}
